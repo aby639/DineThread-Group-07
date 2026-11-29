@@ -1,0 +1,25 @@
+{
+  "member": "Bibek Rai B01845378",
+  "date": "2026-11-28",
+  "scope": "Three recorded checks on the current DineThread customer menu.",
+  "keyboard": {
+    "action": "Reach the dish with Tab, open the dialog with Enter, move focus inside, close with Escape and check where focus returns.",
+    "dish": "Whipped Feta & Honey",
+    "record": "manual-revised.md"
+  },
+  "screenReader": {
+    "tool": "NVDA Speech Viewer",
+    "action": "Submit without a table, select a table and place an order. Observe the status updates and the bill-request acknowledgement.",
+    "dish": "Lemon Tart",
+    "record": "screenreader.md"
+  },
+  "browserZoom": {
+    "browser": "Chrome",
+    "zoomPercent": 200,
+    "action": "Open the dish, use Add and follow the order from the cart to its status.",
+    "dish": "Crispy Rosemary Potatoes",
+    "inputOnAdd": "pointer",
+    "record": "zoom-and-contrast.md"
+  },
+  "evidence": "retest-2026-11-28/README.md"
+}

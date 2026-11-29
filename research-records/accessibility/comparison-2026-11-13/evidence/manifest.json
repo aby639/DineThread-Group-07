@@ -1,0 +1,247 @@
+[
+  {
+    "source": "qa-results/accessibility-baseline-keyboard-1794590305450/results.json",
+    "file": "accessibility-baseline-keyboard-1794590305450--results.json.gz",
+    "originalBytes": 69162,
+    "originalSha256": "50061d9969a1d516a7e75136a5cd84e5abb0df4b7a5d6e7467dfc39e5b812d10",
+    "storedSha256": "92f041dfbcd7999fa4d10ee492966950f8a0202a72435d1953f957e55913892a"
+  },
+  {
+    "source": "qa-results/accessibility-baseline-keyboard-1794590305450/source-manifest.json",
+    "file": "accessibility-baseline-keyboard-1794590305450--source-manifest.json.gz",
+    "originalBytes": 19708,
+    "originalSha256": "914d8025a92e4b289bf98f32be24baa6cf312ec7824332e109401a7142befdc8",
+    "storedSha256": "1f910e1253526aba3663e0e4ef701596b9954101bb073e3772187b3c3df1f973"
+  },
+  {
+    "source": "qa-results/accessibility-baseline-axe-1794594733235/results.json",
+    "file": "accessibility-baseline-axe-1794594733235--results.json.gz",
+    "originalBytes": 459038,
+    "originalSha256": "fa7274e2244c9cc5fb754c33ce92456984a7c26df2ae10ea2281a09476440401",
+    "storedSha256": "9e26d75889af369f736f1875c2bef04a613e70feb05d0a710c42e6d22d729ac6"
+  },
+  {
+    "source": "qa-results/accessibility-baseline-axe-1794594733235/source-manifest.json",
+    "file": "accessibility-baseline-axe-1794594733235--source-manifest.json.gz",
+    "originalBytes": 20079,
+    "originalSha256": "9881d215462e9bdbab73080fe62b74dfefa72d5a136ceb08175cd219c6839e30",
+    "storedSha256": "2f90e46cfce2232d88aafe1ca1218e1c95d2d93bb4f9addd97f54d6c6a8fa4ee"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-keyboard-1794595000192/results.json",
+    "file": "accessibility-recovery-keyboard-1794595000192--results.json.gz",
+    "originalBytes": 74128,
+    "originalSha256": "abdd3da04aa118e9d62eea925abeab2f446fde328ef2be5c8477201e2fb676c1",
+    "storedSha256": "6d237502466fe6e8db69c38f983b5203f767d63b3fe518940c63a3565d15aced"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-keyboard-1794595000192/source-manifest.json",
+    "file": "accessibility-recovery-keyboard-1794595000192--source-manifest.json.gz",
+    "originalBytes": 20146,
+    "originalSha256": "b4fc744f93c5bd42ba84369233fafe4c1642e965aa2141134031b09d937fadd5",
+    "storedSha256": "b87fe859bd70b9d9185f8eaaa56576920e8ae846bc0438abb20eea93f4d069ad"
+  },
+  {
+    "source": "qa-results/accessibility-baseline-axe-1794595353743/results.json",
+    "file": "accessibility-baseline-axe-1794595353743--results.json.gz",
+    "originalBytes": 70575,
+    "originalSha256": "4ced476c695e609048585e9c2a265473507602a3f5bf665580efeb82ee997cb1",
+    "storedSha256": "1b33a7edf9c4a72f981cb6e836b5b3d241d7ef9c3f73526ab5a141ca35e1bb7e"
+  },
+  {
+    "source": "qa-results/accessibility-baseline-axe-1794595353743/source-manifest.json",
+    "file": "accessibility-baseline-axe-1794595353743--source-manifest.json.gz",
+    "originalBytes": 20355,
+    "originalSha256": "3882113fd9a99db482d40259d95d9ef67389a359862eba43a3e128a43c147a2e",
+    "storedSha256": "1895880eade0e66b32a2defb70f8694d8e1e2a38bbc7747d93e18e3480da36d0"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-axe-1794595704683/results.json",
+    "file": "accessibility-recovery-axe-1794595704683--results.json.gz",
+    "originalBytes": 116141,
+    "originalSha256": "a5cc5ab65cc320a67225e8a07f857aafd9a4e7ce24b411db7ecdb6e70bc55f3f",
+    "storedSha256": "daf93795652f6a808bb4d5909be392656ee414542f463378d3edb7c4c8c710f4"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-axe-1794595704683/source-manifest.json",
+    "file": "accessibility-recovery-axe-1794595704683--source-manifest.json.gz",
+    "originalBytes": 20355,
+    "originalSha256": "4c9bbe6622bb57169b92afee3f101907355467cd5fdbf8a20f5af99104765a69",
+    "storedSha256": "9161fc0942c741965de60c517a7a9d77a5fa1d929bdca6b6cd9a24f2743626e0"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-axe-1794595920330/results.json",
+    "file": "accessibility-recovery-axe-1794595920330--results.json.gz",
+    "originalBytes": 25736,
+    "originalSha256": "3bdd6130ba8b9ae49ad802baba90752831035265d01c56fadaa36ff388f992f7",
+    "storedSha256": "be3c181d6c23fa999169f4933465921c11a6c44fe34af3e32f75ad4e48d5d430"
+  },
+  {
+    "source": "qa-results/accessibility-recovery-axe-1794595920330/source-manifest.json",
+    "file": "accessibility-recovery-axe-1794595920330--source-manifest.json.gz",
+    "originalBytes": 19868,
+    "originalSha256": "41c7be468c868d4199714b2c54fa7ce1e4624c8e8072aeac6a5e185013713205",
+    "storedSha256": "4941d9b4d314ac6dee47f8b5968396ca3bcaed33302cc4dd9cda4d8372d2c627"
+  },
+  {
+    "source": "qa-results/screenreader-1794595153110/actions.jsonl",
+    "file": "screenreader-1794595153110--actions.jsonl.gz",
+    "originalBytes": 1157,
+    "originalSha256": "d49cbb3ec9cd77d4f412ebbca3e7de73fac4f69412e46f32be0c95a970a99a6d",
+    "storedSha256": "eae90c69ae663e382b90739ccaee7da7fe32228de0197f4b18c515fbdfd30df2"
+  },
+  {
+    "source": "qa-results/screenreader-1794595153110/nvda-task-speech.txt",
+    "file": "screenreader-1794595153110--nvda-task-speech.txt.gz",
+    "originalBytes": 6127,
+    "originalSha256": "715cab62c4669c719266a5a65f44936f743e6abeb22035c6941a8323d59d283b",
+    "storedSha256": "ba4196a3ab2001719bbcb75d655decc19b3c8517ea9cf07df681a5b301b22f89"
+  },
+  {
+    "source": "qa-results/screenreader-1794595153110/recovery-bill.png",
+    "file": "screenreader-1794595153110--recovery-bill.png",
+    "originalBytes": 50462,
+    "originalSha256": "39949b44dfd18af3afd32b22266f46b9cf95a7e08024aaf6b4ffa81d69714e14",
+    "storedSha256": "39949b44dfd18af3afd32b22266f46b9cf95a7e08024aaf6b4ffa81d69714e14"
+  },
+  {
+    "source": "qa-results/screenreader-1794595153110/source-manifest.json",
+    "file": "screenreader-1794595153110--source-manifest.json.gz",
+    "originalBytes": 20355,
+    "originalSha256": "3882113fd9a99db482d40259d95d9ef67389a359862eba43a3e128a43c147a2e",
+    "storedSha256": "1895880eade0e66b32a2defb70f8694d8e1e2a38bbc7747d93e18e3480da36d0"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/actions.jsonl",
+    "file": "screenreader-1794595717603--actions.jsonl.gz",
+    "originalBytes": 1445,
+    "originalSha256": "2ed9c99c164fcf93fb741adc07556516fd187a861a411fddfe670a299c906d30",
+    "storedSha256": "f62bc35f001ec3431062bfdf9a58c28458d987a389633e3e650346a6b6c3d46d"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/baseline-preparing.png",
+    "file": "screenreader-1794595717603--baseline-preparing.png",
+    "originalBytes": 47961,
+    "originalSha256": "faadc120608db2f7c42daff4d2a2ccd30284c1ce1441778022078907e13b68c8",
+    "storedSha256": "faadc120608db2f7c42daff4d2a2ccd30284c1ce1441778022078907e13b68c8"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/baseline-ready.png",
+    "file": "screenreader-1794595717603--baseline-ready.png",
+    "originalBytes": 51147,
+    "originalSha256": "2096ded895d9d92980d7f7626dcdced772185c3b621a4355a1c747497de35be3",
+    "storedSha256": "2096ded895d9d92980d7f7626dcdced772185c3b621a4355a1c747497de35be3"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/nvda-task-speech.txt",
+    "file": "screenreader-1794595717603--nvda-task-speech.txt.gz",
+    "originalBytes": 1989,
+    "originalSha256": "30337fb20f0e90d5605b69c516436a3fabea4a664c21672d9d1fe046cda0b198",
+    "storedSha256": "2c534632aff0bf820368285c1afd3c7c31c2ba8c00cd09a2aaa0ada19b283cb4"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/recovery-bill-final.png",
+    "file": "screenreader-1794595717603--recovery-bill-final.png",
+    "originalBytes": 60514,
+    "originalSha256": "41b4a21dc0e8d53c3c09dc1485aa89236d538fe61213191eac61b83af9175a66",
+    "storedSha256": "41b4a21dc0e8d53c3c09dc1485aa89236d538fe61213191eac61b83af9175a66"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/recovery-preparing.png",
+    "file": "screenreader-1794595717603--recovery-preparing.png",
+    "originalBytes": 60218,
+    "originalSha256": "8fc73f75d23f0050ac4cfc3dbdb965598c50ca3e52a5a08ceda9954c1494d574",
+    "storedSha256": "8fc73f75d23f0050ac4cfc3dbdb965598c50ca3e52a5a08ceda9954c1494d574"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/recovery-ready.png",
+    "file": "screenreader-1794595717603--recovery-ready.png",
+    "originalBytes": 62744,
+    "originalSha256": "a3fc8cdd4426b6b5e317d8988ea587651dcc06d91cbad49e429a910c4fd5660e",
+    "storedSha256": "a3fc8cdd4426b6b5e317d8988ea587651dcc06d91cbad49e429a910c4fd5660e"
+  },
+  {
+    "source": "qa-results/screenreader-1794595717603/source-manifest.json",
+    "file": "screenreader-1794595717603--source-manifest.json.gz",
+    "originalBytes": 20355,
+    "originalSha256": "4c9bbe6622bb57169b92afee3f101907355467cd5fdbf8a20f5af99104765a69",
+    "storedSha256": "9161fc0942c741965de60c517a7a9d77a5fa1d929bdca6b6cd9a24f2743626e0"
+  },
+  {
+    "source": "qa-results/screenreader-1794598647715/actions.jsonl",
+    "file": "screenreader-1794598647715--actions.jsonl.gz",
+    "originalBytes": 15806,
+    "originalSha256": "0c625ff95bc99cab8057c5e81e2a962c8bb9a6c13bd19ddd1eb6f7507c15c776",
+    "storedSha256": "0749cd330e563a9b828bea8119437e83fe9d4df09018bc074b18895423db2b1a"
+  },
+  {
+    "source": "qa-results/screenreader-1794598647715/baseline-native-status-200.png",
+    "file": "screenreader-1794598647715--baseline-native-status-200.png",
+    "originalBytes": 62547,
+    "originalSha256": "00602be7772b095e7e832344157aa78035555da120cc7b58659dd9650b6512ea",
+    "storedSha256": "00602be7772b095e7e832344157aa78035555da120cc7b58659dd9650b6512ea"
+  },
+  {
+    "source": "qa-results/screenreader-1794598647715/recovery-native-dialog-200.png",
+    "file": "screenreader-1794598647715--recovery-native-dialog-200.png",
+    "originalBytes": 67824,
+    "originalSha256": "ed12ce14992fb8b2084ed3839742f61d6aa1af89c0e7db55c97a3b3c03fb8132",
+    "storedSha256": "ed12ce14992fb8b2084ed3839742f61d6aa1af89c0e7db55c97a3b3c03fb8132"
+  },
+  {
+    "source": "qa-results/screenreader-1794598647715/recovery-native-menu-200.png",
+    "file": "screenreader-1794598647715--recovery-native-menu-200.png",
+    "originalBytes": 60938,
+    "originalSha256": "30e63ff8b056ba54dc4f7ed05716867030690388e0bbf5436fcfa6b00b2de68d",
+    "storedSha256": "30e63ff8b056ba54dc4f7ed05716867030690388e0bbf5436fcfa6b00b2de68d"
+  },
+  {
+    "source": "qa-results/screenreader-1794598647715/source-manifest.json",
+    "file": "screenreader-1794598647715--source-manifest.json.gz",
+    "originalBytes": 20577,
+    "originalSha256": "82ff5ff00ba3023c270e17bfcbeefbb75a40434a01a6da125e4a67b4849d1b2e",
+    "storedSha256": "06c164fad97eab1d56af52b2a553177cfa1dec9cb34cf8f5cf59fab810d2dc98"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/actions.jsonl",
+    "file": "screenreader-1794599076914--actions.jsonl.gz",
+    "originalBytes": 14438,
+    "originalSha256": "9e47d8b2f48f05703e8ca6b6c0da3e0ee944027cb4fd25d3548922bbaf2c5bd7",
+    "storedSha256": "d290c41123302434d42b46886086e840e09e05f10592bffcd1551a1ae1539f2a"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/recovery-native-add-focus-200.png",
+    "file": "screenreader-1794599076914--recovery-native-add-focus-200.png",
+    "originalBytes": 69718,
+    "originalSha256": "41167cd77d1e0204837ffa4821a1b6fba76e2e16b7c0cfc270558ae81f8d54ed",
+    "storedSha256": "41167cd77d1e0204837ffa4821a1b6fba76e2e16b7c0cfc270558ae81f8d54ed"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/recovery-native-cart-200.png",
+    "file": "screenreader-1794599076914--recovery-native-cart-200.png",
+    "originalBytes": 54055,
+    "originalSha256": "603e16d38fc99e7f59b345531807d38c21822105448dcdeaedd57beab2db962a",
+    "storedSha256": "603e16d38fc99e7f59b345531807d38c21822105448dcdeaedd57beab2db962a"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/recovery-native-dialog-200.png",
+    "file": "screenreader-1794599076914--recovery-native-dialog-200.png",
+    "originalBytes": 66008,
+    "originalSha256": "d3644538d705661ea0db68d75e095dbc9eda7652a72a3309283ba9842f0b4bf9",
+    "storedSha256": "d3644538d705661ea0db68d75e095dbc9eda7652a72a3309283ba9842f0b4bf9"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/recovery-native-status-200.png",
+    "file": "screenreader-1794599076914--recovery-native-status-200.png",
+    "originalBytes": 64114,
+    "originalSha256": "3425518372dee3115437944839f156f4765769ed8aca113057e116cc520789e0",
+    "storedSha256": "3425518372dee3115437944839f156f4765769ed8aca113057e116cc520789e0"
+  },
+  {
+    "source": "qa-results/screenreader-1794599076914/source-manifest.json",
+    "file": "screenreader-1794599076914--source-manifest.json.gz",
+    "originalBytes": 20781,
+    "originalSha256": "b076557f66f3cbd706603fb6cf07ec958f67fd3fc63215b2b0861b8baefbc76a",
+    "storedSha256": "5ac8c21999f3a6bbf207884a1d0745577bc7f3e74aa08aad1d799d8d857a251f"
+  }
+]
